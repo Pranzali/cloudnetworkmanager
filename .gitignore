@@ -17,3 +17,5 @@ frontend/dist/
 .vscode/
 .DS_Store
 Thumbs.db
+# Downloaded Python packages used for offline Docker builds
+backend/wheels/
