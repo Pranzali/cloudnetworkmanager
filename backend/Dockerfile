@@ -8,11 +8,10 @@ WORKDIR /app
 # Copy the dependency list
 COPY requirements.txt .
 
-# Copy downloaded Python packages
-COPY wheels/ ./wheels/
+
 
 # Install dependencies without accessing the internet
-RUN pip install --no-cache-dir --no-index --find-links=./wheels -r requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy backend application files
 COPY . .
